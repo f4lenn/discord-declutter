@@ -1,7 +1,7 @@
 /**
 *@name Discord Debloat
 *@author f4lenn/mactim1
-*@version 1.0.0
+*@version 1.0.1
 *@description Hides annoying UI clutter
 */
 
@@ -20,13 +20,11 @@ li:has([href="/quest-home"]),
 
 /* Profile popout & top bar (Badges, Orbs, Help) */
 a[href*="support.discord.com"],
-[class*="menus_"] > [class*="menuOverlay_"]:first-child > ul > li:nth-child(3),
-[class*="menus_"] > [class*="menuOverlay_"]:first-child > ul > li:nth-child(4) {
+[class*="menus_"] ul:has(> li:nth-child(4):last-child) > li:nth-last-child(-n+2) {
     display: none !important;
 }
 
 /* Remove leftover divider lines inside the profile popout */
-[class*="menus_"] > [class*="menuOverlay_"]:first-child > ul > li:nth-child(2)::after,
-[class*="menus_"] > [class*="menuOverlay_"]:first-child > ul > li:nth-child(3)::after {
+[class*="menus_"] ul:has(> li:nth-child(4):last-child) > li:nth-child(2)::after {
     display: none !important;
 }

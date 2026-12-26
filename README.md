@@ -1,4 +1,4 @@
-# Discord Debloat
+# Discord Declutter
 
 A Discord theme that hides annoying UI clutter. Written for Vencord, but works with other client mods.
 
@@ -13,16 +13,16 @@ A Discord theme that hides annoying UI clutter. Written for Vencord, but works w
 
 Paste this link into **User Settings > Vencord > Themes > Online Themes**:
 ```text
-https://raw.githubusercontent.com/f4lenn/discord-debloat/main/DiscordDebloat.theme.css
+https://raw.githubusercontent.com/f4lenn/discord-declutter/main/DiscordDeclutter.theme.css
 ```
 
 **2. Local theme**
 
-Download [`DiscordDebloat.theme.css`](https://raw.githubusercontent.com/f4lenn/discord-debloat/main/DiscordDebloat.theme.css), place it in your `themes` folder and turn the theme on in settings.
+Download [`DiscordDeclutter.theme.css`](https://raw.githubusercontent.com/f4lenn/discord-declutter/main/DiscordDeclutter.theme.css), place it in your `themes` folder and turn the theme on in settings.
 
 **3. QuickCSS**
 
 Paste this line into your QuickCSS file:
 ```css
-@import url("https://raw.githubusercontent.com/f4lenn/discord-debloat/main/DiscordDebloat.theme.css");
+@import url("https://raw.githubusercontent.com/f4lenn/discord-declutter/main/DiscordDeclutter.theme.css");
 ```
